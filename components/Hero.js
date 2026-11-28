@@ -25,7 +25,7 @@ const Hero = () => {
           Ship your startup in days, not weeks
         </h1>
         <p className="text-lg opacity-80 leading-relaxed">
-          The NextJS boilerplate with all you need to build your SaaS, AI tool,
+          The NextJS boilerplate with all you need to build your SaaS, Super Intelligence tool,
           or any other web app. From idea to production in 5 minutes.
         </p>
         <button className="btn btn-primary btn-wide">

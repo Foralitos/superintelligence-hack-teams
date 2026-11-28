@@ -3,7 +3,7 @@ const config = {
   appName: "ShipFast",
   // REQUIRED: a short description of your app for SEO tags (can be overwritten)
   appDescription:
-    "The NextJS boilerplate with all you need to build your SaaS, AI tool, or any other web app.",
+    "The NextJS boilerplate with all you need to build your SaaS, Super Intelligence tool, or any other web app.",
   // REQUIRED (no https://, not trialing slash at the end, just the naked domain)
   domainName: "shipfa.st",
   crisp: {
