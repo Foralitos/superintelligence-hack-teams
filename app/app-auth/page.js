@@ -4,7 +4,7 @@ import { signAppToken } from "@/libs/appToken";
 import AppAuthRedirect from "./AppAuthRedirect";
 
 export const metadata = {
-  title: "Conectar Chamby",
+  title: "Chamby",
   robots: { index: false, follow: false },
 };
 
@@ -16,12 +16,14 @@ export default async function AppAuthPage({ searchParams }) {
   const session = await auth();
   const params = await searchParams;
   const state = typeof params?.state === "string" ? params.state : "";
+  // La app manda su idioma para que esta página salga igual que ella.
+  const lang = params?.lang === "es" ? "es" : "en";
 
   if (!session?.user?.id) {
     // `state` se conserva en la vuelta por el login para que llegue al enlace.
-    const callbackUrl = state
-      ? `/app-auth?state=${encodeURIComponent(state)}`
-      : "/app-auth";
+    const callbackUrl = `/app-auth?lang=${lang}${
+      state ? `&state=${encodeURIComponent(state)}` : ""
+    }`;
     redirect(`/api/auth/signin?callbackUrl=${encodeURIComponent(callbackUrl)}`);
   }
 
@@ -31,6 +33,11 @@ export default async function AppAuthPage({ searchParams }) {
   });
 
   return (
-    <AppAuthRedirect token={token} state={state} email={session.user.email} />
+    <AppAuthRedirect
+      token={token}
+      state={state}
+      email={session.user.email}
+      lang={lang}
+    />
   );
 }
