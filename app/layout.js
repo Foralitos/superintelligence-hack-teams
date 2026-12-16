@@ -36,7 +36,7 @@ export const metadata = getSEOTags();
 export default function RootLayout({ children }) {
   return (
     <html
-      lang="es"
+      lang="en"
       data-theme={config.colors.theme}
       className={`${displaySans.variable} ${systemMono.variable} ${handwrittenNote.variable}`}
     >

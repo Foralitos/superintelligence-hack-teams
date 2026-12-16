@@ -6,19 +6,20 @@ export const getSEOTags = ({
   keywords,
   openGraph,
   canonicalUrlRelative,
+  locale,
   extraTags,
 } = {}) => {
   return {
-    title: title || `${config.appName} — Super Intelligence para equipos en macOS`,
+    title: title || `${config.appName} — Work as usual. Chamby updates Linear.`,
     description: description || config.appDescription,
     keywords: keywords || [
       "Chamby",
-      "Super Intelligence",
       "Linear",
       "macOS",
       "Dynamic Island",
-      "Equipos",
-      "Seguimiento automático",
+      "standup",
+      "task tracking",
+      "seguimiento de tareas",
     ],
     applicationName: config.appName,
     metadataBase: new URL(
@@ -27,26 +28,30 @@ export const getSEOTags = ({
         : `https://${config.domainName}/`
     ),
     openGraph: {
-      title: openGraph?.title || `${config.appName} — Trabaja normal. Chamby actualiza Linear.`,
-      description: openGraph?.description || config.appDescription,
+      title: openGraph?.title || title || `${config.appName} — Work as usual. Chamby updates Linear.`,
+      description: openGraph?.description || description || config.appDescription,
       url: openGraph?.url || `https://${config.domainName}/`,
       siteName: config.appName,
-      locale: "es_MX",
+      locale: locale || "en_US",
       type: "website",
     },
     twitter: {
-      title: openGraph?.title || `${config.appName} — Super Intelligence para equipos`,
-      description: openGraph?.description || config.appDescription,
+      title: openGraph?.title || title || `${config.appName} — Work as usual. Chamby updates Linear.`,
+      description: openGraph?.description || description || config.appDescription,
       card: "summary_large_image",
     },
     ...(canonicalUrlRelative && {
-      alternates: { canonical: canonicalUrlRelative },
+      alternates: {
+        canonical: canonicalUrlRelative,
+        // Las dos versiones de la landing, para que los buscadores las relacionen.
+        languages: { en: "/", es: "/es" },
+      },
     }),
     ...extraTags,
   };
 };
 
-export const renderSchemaTags = () => {
+export const renderSchemaTags = (description) => {
   return (
     <script
       type="application/ld+json"
@@ -55,7 +60,7 @@ export const renderSchemaTags = () => {
           "@context": "http://schema.org",
           "@type": "SoftwareApplication",
           name: config.appName,
-          description: config.appDescription,
+          description: description || config.appDescription,
           operatingSystem: "macOS 14+",
           applicationCategory: "ProductivityApplication",
           author: {

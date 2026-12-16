@@ -1,8 +1,8 @@
 const config = {
   appName: "Chamby",
   appDescription:
-    "Escucha lo que pasa en tu compu con Super Intelligence, sabe automáticamente qué hiciste y tacha tus tareas en Linear, Jira, Notion y más — sin perseguir a nadie.",
-  domainName: "chamby.app",
+    "A Mac app that sees what you're working on, knows what you did and checks off your Linear tasks for you, with your confirmation. Nobody has to chase anybody.",
+  domainName: "chamby-kappa.vercel.app",
   downloadUrl: "https://github.com/Foralitos/chamby-releases/releases/latest/download/Chamby-arm64.dmg",
   githubAppUrl: "https://github.com/Foralitos/chamby-releases",
   githubWebUrl: "https://github.com/Foralitos/superintelligence-hack-teams",

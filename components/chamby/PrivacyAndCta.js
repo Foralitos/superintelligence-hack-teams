@@ -1,31 +1,6 @@
 import config from "@/config";
 
-const PRIVACY_PILLS = [
-  "Todo corre en tu Mac (en memoria)",
-  "Sin grabar pantalla ni leer tus chats",
-  "API keys solo en tu Keychain",
-  "Excluye gestores de contraseñas",
-];
-
-const STEPS = [
-  {
-    num: "01",
-    title: "Descarga el .dmg",
-    copy: "App nativa firmada para macOS 14+. Sin servidores intermedios ni cuenta nueva.",
-  },
-  {
-    num: "02",
-    title: "Conecta tu tablero",
-    copy: "Conecta Linear, Jira, Notion o cualquier conector MCP + ElevenLabs. Tus keys nunca salen de tu Keychain.",
-  },
-  {
-    num: "03",
-    title: "Presiona ⌃⌥",
-    copy: "Chamby aparece en tu muesca, entiende tu sprint y empieza a tachar contigo.",
-  },
-];
-
-export default function PrivacyAndCta() {
+export default function PrivacyAndCta({ t }) {
   return (
     <>
       {/* Privacy + 3-step install */}
@@ -41,19 +16,18 @@ export default function PrivacyAndCta() {
             </div>
 
             <h2 className="mx-auto max-w-[640px] text-[34px] sm:text-[48px] font-semibold leading-[1.04] tracking-[-0.04em] text-[#070709]">
-              Tu equipo avanza.
+              {t.h2a}
               <br />
-              Tus tareas se tachan solas.
+              {t.h2b}
             </h2>
 
             <p className="mx-auto mt-4 max-w-[500px] text-[16px] sm:text-[18px] leading-[1.49] tracking-[-0.01em] text-[#60606c]">
-              Todo el cerebro de Super Intelligence vive en tu Mac. Instala en menos de
-              dos minutos.
+              {t.paragraph}
             </p>
 
             {/* Privacy pills */}
             <div className="mt-7 flex flex-wrap items-center justify-center gap-2">
-              {PRIVACY_PILLS.map((pill) => (
+              {t.pills.map((pill) => (
                 <span
                   key={pill}
                   className="inline-flex items-center gap-2 rounded-[100px] border border-[#070709]/12 bg-[#f5f5f5] px-3.5 py-1.5 text-[12px] font-medium text-[#070709]"
@@ -64,6 +38,10 @@ export default function PrivacyAndCta() {
               ))}
             </div>
 
+            <p className="mx-auto mt-5 max-w-[560px] text-[13px] leading-[1.5] text-[#60606c]">
+              {t.judgeNote}
+            </p>
+
             {/* Primary CTA */}
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
               <a
@@ -72,7 +50,7 @@ export default function PrivacyAndCta() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2.5 rounded-[100px] bg-[#070709] px-8 py-4 text-[15px] font-medium tracking-[-0.01em] text-white shadow-pill-cta hover:bg-[#151515] transition-colors"
               >
-                <span>Descargar Chamby para Mac (.dmg)</span>
+                <span>{t.download}</span>
                 <svg
                   className="h-4 w-4 text-white/80"
                   viewBox="0 0 16 16"
@@ -92,13 +70,13 @@ export default function PrivacyAndCta() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-[100px] border border-[#070709]/20 bg-white px-6 py-4 text-[15px] font-medium tracking-[-0.01em] text-[#070709] hover:border-[#070709]/50 transition-colors"
               >
-                Código abierto en GitHub
+                {t.github}
               </a>
             </div>
 
             {/* 3-step install grid */}
             <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 text-left border-t border-[#070709]/10 pt-10">
-              {STEPS.map((step) => (
+              {t.steps.map((step) => (
                 <div
                   key={step.num}
                   className="rounded-[16px] border border-[#070709]/10 bg-[#f5f5f5]/60 p-5"
@@ -130,7 +108,7 @@ export default function PrivacyAndCta() {
             />
             <span className="font-semibold text-[#070709]">Chamby</span>
             <span>·</span>
-            <span>Hecho con Super Intelligence en Chihuahua</span>
+            <span>{t.madeIn}</span>
           </div>
 
           <div className="flex items-center gap-5 font-mono text-[12px]">
@@ -140,7 +118,7 @@ export default function PrivacyAndCta() {
               rel="noopener noreferrer"
               className="hover:text-[#070709] transition-colors"
             >
-              Repo Mac
+              {t.downloads}
             </a>
             <a
               href={config.githubWebUrl}
@@ -148,7 +126,7 @@ export default function PrivacyAndCta() {
               rel="noopener noreferrer"
               className="hover:text-[#070709] transition-colors"
             >
-              Repo Web
+              {t.webRepo}
             </a>
             <span>{config.minMacOS}</span>
           </div>
