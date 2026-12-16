@@ -43,31 +43,10 @@ export default function Navbar({ t }) {
             {t.switchLabel}
           </a>
           <a
-            href={config.githubAppUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center justify-center rounded-[100px] border border-[#070709]/18 bg-transparent px-4 py-2 text-[14px] font-medium tracking-[-0.01em] text-[#070709] hover:border-[#070709]/45 transition-colors"
+            href="#waitlist"
+            className="inline-flex items-center justify-center rounded-[100px] bg-[#070709] px-5 py-2.5 text-[14px] font-medium tracking-[-0.01em] text-white shadow-pill-cta hover:bg-[#151515] transition-colors"
           >
-            GitHub
-          </a>
-          <a
-            href={config.downloadUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 rounded-[100px] bg-[#070709] px-5 py-2.5 text-[14px] font-medium tracking-[-0.01em] text-white shadow-pill-cta hover:bg-[#151515] transition-colors"
-          >
-            <span>{t.download}</span>
-            <svg
-              className="h-3.5 w-3.5 text-white/80"
-              viewBox="0 0 16 16"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M8 2.5v8.25M4.75 7.75 8 11l3.25-3.25M2.75 13.25h10.5" />
-            </svg>
+            {t.join}
           </a>
         </div>
       </div>

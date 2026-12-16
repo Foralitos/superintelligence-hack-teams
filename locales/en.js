@@ -13,7 +13,7 @@ const en = {
     sensors: "Sensors",
     voice: "Voice ⌃⌥",
     team: "Team",
-    download: "Download",
+    join: "Join the waitlist",
     switchLabel: "Español",
     switchHref: "/es",
   },
@@ -23,8 +23,6 @@ const en = {
     line2: "Chamby updates",
     paragraph:
       "Chamby sees what happens on your computer, knows what you did and checks off your tasks for you — nobody has to chase anybody.",
-    download: "Download Chamby (.dmg)",
-    github: "Releases on GitHub",
     small: "Free · Apple Silicon (macOS 14+) · Your API keys live only in your Keychain",
     steps: [
       { num: "01", title: "Sees your computer", desc: "Detects your apps, files, commits and on-screen context, on your Mac." },
@@ -178,10 +176,18 @@ const en = {
       },
     ],
   },
+  waitlist: {
+    label: "Your email",
+    placeholder: "you@email.com",
+    button: "Join the waitlist",
+    sending: "Sending…",
+    success: "You're in! We'll email you when it's your turn.",
+    error: "I couldn't add you. Try again.",
+  },
   cta: {
     h2a: "Your team moves forward.",
     h2b: "Your tasks check themselves off.",
-    paragraph: "Install in under two minutes.",
+    paragraph: "We're opening access gradually. Leave your email and we'll let you know when it's your turn.",
     pills: [
       "The sensors run on your Mac",
       "What it reads from your screen never leaves your Mac",
@@ -190,15 +196,12 @@ const en = {
     ],
     judgeNote:
       "To decide which checkbox a commit completes, Chamby sends its judge the task title, its checkboxes, the commit message and the file names. Nothing else.",
-    download: "Download Chamby for Mac (.dmg)",
-    github: "Releases on GitHub",
     steps: [
-      { num: "01", title: "Download the .dmg", copy: "Native app, signed and notarized for macOS 14+. It updates itself." },
+      { num: "01", title: "Join the waitlist", copy: "We email you the app: native, signed and notarized for macOS 14+. It updates itself." },
       { num: "02", title: "Connect Linear", copy: "Paste your personal Linear API key and sign in with Google. Your key never leaves your Keychain." },
       { num: "03", title: "Press ⌃⌥", copy: "Chamby shows up in your notch, understands your sprint and starts checking things off with you." },
     ],
     madeIn: "Made in Chihuahua",
-    downloads: "Downloads",
     webRepo: "Web repo",
   },
 };

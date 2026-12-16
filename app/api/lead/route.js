@@ -1,32 +1,31 @@
 import { NextResponse } from "next/server";
 import connectMongo from "@/libs/mongoose";
+import Lead from "@/models/Lead";
 
-// This route is used to store the leads that are generated from the landing page.
-// The API call is initiated by <ButtonLead /> component
-// Duplicate emails just return 200 OK
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+// Guarda los correos de la lista de espera de la landing (<WaitlistForm />).
+// Un correo repetido regresa 200 igual, para no revelar quién ya está apuntado.
 export async function POST(req) {
-  await connectMongo();
-
-  const body = await req.json();
-
-  if (!body.email) {
-    return NextResponse.json({ error: "Email is required" }, { status: 400 });
+  let body;
+  try {
+    body = await req.json();
+  } catch {
+    return NextResponse.json({ error: "Invalid body" }, { status: 400 });
   }
 
+  const email = typeof body?.email === "string" ? body.email.trim().toLowerCase() : "";
+  if (!email || email.length > 254 || !EMAIL_PATTERN.test(email)) {
+    return NextResponse.json({ error: "Email is required" }, { status: 400 });
+  }
+  const lang = body?.lang === "es" ? "es" : "en";
+
   try {
-    // Here you can add your own logic
-    // For instance, sending a welcome email (use the the sendEmail helper function from /libs/resend)
-    // For instance, saving the lead in the database (uncomment the code below)
-
-    // const lead = await Lead.findOne({ email: body.email });
-
-    // if (!lead) {
-    // 	await Lead.create({ email: body.email });
-    // }
-
+    await connectMongo();
+    await Lead.updateOne({ email }, { $setOnInsert: { email, lang } }, { upsert: true });
     return NextResponse.json({});
-  } catch (e) {
-    console.error(e);
-    return NextResponse.json({ error: e.message }, { status: 500 });
+  } catch (error) {
+    console.error("lead error:", error.message);
+    return NextResponse.json({ error: "Server error" }, { status: 500 });
   }
 }

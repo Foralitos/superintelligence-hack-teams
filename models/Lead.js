@@ -13,6 +13,11 @@ const leadSchema = mongoose.Schema(
       private: true,
       required: true,
     },
+    // Idioma de la landing desde la que se apuntó ("en" o "es"), para escribirle en el suyo.
+    lang: {
+      type: String,
+      default: "en",
+    },
   },
   {
     timestamps: true,

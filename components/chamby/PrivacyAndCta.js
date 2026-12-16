@@ -1,6 +1,7 @@
 import config from "@/config";
+import WaitlistForm from "@/components/chamby/WaitlistForm";
 
-export default function PrivacyAndCta({ t }) {
+export default function PrivacyAndCta({ t, waitlist, lang }) {
   return (
     <>
       {/* Privacy + 3-step install */}
@@ -42,36 +43,9 @@ export default function PrivacyAndCta({ t }) {
               {t.judgeNote}
             </p>
 
-            {/* Primary CTA */}
-            <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
-              <a
-                href={config.downloadUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2.5 rounded-[100px] bg-[#070709] px-8 py-4 text-[15px] font-medium tracking-[-0.01em] text-white shadow-pill-cta hover:bg-[#151515] transition-colors"
-              >
-                <span>{t.download}</span>
-                <svg
-                  className="h-4 w-4 text-white/80"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.8"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
-                  <path d="M8 2.5v8.25M4.75 7.75 8 11l3.25-3.25M2.75 13.25h10.5" />
-                </svg>
-              </a>
-
-              <a
-                href={config.githubAppUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-[100px] border border-[#070709]/20 bg-white px-6 py-4 text-[15px] font-medium tracking-[-0.01em] text-[#070709] hover:border-[#070709]/50 transition-colors"
-              >
-                {t.github}
-              </a>
+            {/* Lista de espera */}
+            <div id="waitlist" className="mt-9 scroll-mt-24">
+              <WaitlistForm t={waitlist} lang={lang} tone="light" />
             </div>
 
             {/* 3-step install grid */}
@@ -112,14 +86,6 @@ export default function PrivacyAndCta({ t }) {
           </div>
 
           <div className="flex items-center gap-5 font-mono text-[12px]">
-            <a
-              href={config.githubAppUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-[#070709] transition-colors"
-            >
-              {t.downloads}
-            </a>
             <a
               href={config.githubWebUrl}
               target="_blank"

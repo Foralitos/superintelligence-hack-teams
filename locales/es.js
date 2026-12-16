@@ -13,7 +13,7 @@ const es = {
     sensors: "Sensores",
     voice: "Voz ⌃⌥",
     team: "Equipo",
-    download: "Descargar",
+    join: "Unirme a la lista",
     switchLabel: "English",
     switchHref: "/?lang=en",
   },
@@ -23,8 +23,6 @@ const es = {
     line2: "Chamby actualiza",
     paragraph:
       "Chamby ve lo que pasa en tu compu, sabe qué hiciste y tacha las tareas por ti — sin que nadie persiga a nadie.",
-    download: "Descargar Chamby (.dmg)",
-    github: "Versiones en GitHub",
     small: "Gratis · Apple Silicon (macOS 14+) · Tus API keys viven solo en tu Keychain",
     steps: [
       { num: "01", title: "Ve tu compu", desc: "Detecta en tu Mac tus apps, archivos, commits y contexto en pantalla." },
@@ -178,10 +176,18 @@ const es = {
       },
     ],
   },
+  waitlist: {
+    label: "Tu correo",
+    placeholder: "tu@correo.com",
+    button: "Unirme a la lista",
+    sending: "Enviando…",
+    success: "¡Listo! Te avisamos por correo cuando te toque.",
+    error: "No pude apuntarte. Intenta otra vez.",
+  },
   cta: {
     h2a: "Tu equipo avanza.",
     h2b: "Tus tareas se tachan solas.",
-    paragraph: "Instala en menos de dos minutos.",
+    paragraph: "Estamos abriendo el acceso poco a poco. Deja tu correo y te avisamos cuando te toque.",
     pills: [
       "Los sensores corren en tu Mac",
       "Lo que lee de tu pantalla nunca sale de tu Mac",
@@ -190,15 +196,12 @@ const es = {
     ],
     judgeNote:
       "Para decidir qué casilla cumple un commit, Chamby manda a su juez el título de la tarea, sus casillas, el mensaje del commit y los nombres de archivo. Nada más.",
-    download: "Descargar Chamby para Mac (.dmg)",
-    github: "Versiones en GitHub",
     steps: [
-      { num: "01", title: "Descarga el .dmg", copy: "App nativa firmada y notarizada para macOS 14+. Se actualiza sola." },
+      { num: "01", title: "Apúntate a la lista", copy: "Te mandamos la app por correo: nativa, firmada y notarizada para macOS 14+. Se actualiza sola." },
       { num: "02", title: "Conecta Linear", copy: "Pega tu API key personal de Linear e inicia sesión con Google. Tu key nunca sale de tu Keychain." },
       { num: "03", title: "Presiona ⌃⌥", copy: "Chamby aparece en tu muesca, entiende tu sprint y empieza a tachar contigo." },
     ],
     madeIn: "Hecho en Chihuahua",
-    downloads: "Descargas",
     webRepo: "Repo web",
   },
 };

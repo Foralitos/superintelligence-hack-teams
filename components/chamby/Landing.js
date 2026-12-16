@@ -16,11 +16,11 @@ export default function Landing({ t }) {
       <div className="min-h-screen bg-white text-[#070709]">
         <Navbar t={t.nav} />
         <main>
-          <HeroDesktop t={t.hero} />
+          <HeroDesktop t={t.hero} waitlist={t.waitlist} lang={t.lang} />
           <BeforeAfter t={t.before} />
           <FeatureCards t={t.features} />
           <TeamFeatures t={t.team} />
-          <PrivacyAndCta t={t.cta} />
+          <PrivacyAndCta t={t.cta} waitlist={t.waitlist} lang={t.lang} />
         </main>
       </div>
     </>

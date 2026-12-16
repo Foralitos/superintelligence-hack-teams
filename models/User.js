@@ -36,6 +36,12 @@ const userSchema = mongoose.Schema(
       type: Boolean,
       default: false,
     },
+    // Aprobado para usar el juez (salió de la lista de espera). Lo enciende Fora a mano,
+    // o se aprueba por correo en BETA_ALLOWED_EMAILS.
+    betaAccess: {
+      type: Boolean,
+      default: false,
+    },
   },
   {
     timestamps: true,
