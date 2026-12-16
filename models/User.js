@@ -36,6 +36,11 @@ const userSchema = mongoose.Schema(
       type: Boolean,
       default: false,
     },
+    // Beta cerrada de la app de Mac: lo enciende Fora a mano (o por BETA_ALLOWED_EMAILS).
+    betaAccess: {
+      type: Boolean,
+      default: false,
+    },
   },
   {
     timestamps: true,
