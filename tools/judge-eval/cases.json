@@ -1,0 +1,786 @@
+{
+ "about": "Banco de casos para medir al juez. Commits reales de repos de Fora contra un sprint de 11 tareas; `expected` son las casillas que un humano aceptaría (vacío = lo correcto es callarse). Las tareas se redactaron conociendo los commits, así que sirve para comparar variantes, no como número absoluto.",
+ "tasks": [
+  {
+   "identifier": "FOR-1",
+   "title": {
+    "es": "Correcciones de la landing de lotes en Oaxaca",
+    "en": "Fixes to the Oaxaca lots landing page"
+   },
+   "items": [
+    {
+     "id": "FOR-1.1",
+     "text": {
+      "es": "Aplicar las observaciones del QA del cliente",
+      "en": "Apply the client's QA feedback"
+     }
+    },
+    {
+     "id": "FOR-1.2",
+     "text": {
+      "es": "Poner el copy v2 que mandó el cliente",
+      "en": "Put in the v2 copy the client sent"
+     }
+    },
+    {
+     "id": "FOR-1.3",
+     "text": {
+      "es": "Revisar que el formulario de contacto envíe",
+      "en": "Check that the contact form sends"
+     }
+    }
+   ]
+  },
+  {
+   "identifier": "FOR-2",
+   "title": {
+    "es": "SEO del sitio de Coral",
+    "en": "SEO for the Coral site"
+   },
+   "items": [
+    {
+     "id": "FOR-2.1",
+     "text": {
+      "es": "Imagen para compartir en todas las páginas",
+      "en": "Share image on every page"
+     }
+    },
+    {
+     "id": "FOR-2.2",
+     "text": {
+      "es": "Textos alternativos en imágenes",
+      "en": "Alt text on images"
+     }
+    },
+    {
+     "id": "FOR-2.3",
+     "text": {
+      "es": "Datos estructurados de preguntas frecuentes",
+      "en": "FAQ structured data"
+     }
+    },
+    {
+     "id": "FOR-2.4",
+     "text": {
+      "es": "Configurar robots",
+      "en": "Set up robots"
+     }
+    }
+   ]
+  },
+  {
+   "identifier": "FOR-3",
+   "title": {
+    "es": "Rendimiento en celular de Coral",
+    "en": "Coral mobile performance"
+   },
+   "items": [
+    {
+     "id": "FOR-3.1",
+     "text": {
+      "es": "Subir la calificación de PageSpeed en móvil",
+      "en": "Raise the mobile PageSpeed score"
+     }
+    },
+    {
+     "id": "FOR-3.2",
+     "text": {
+      "es": "Quitar el texto de carga del inicio",
+      "en": "Remove the loading text from the home page"
+     }
+    }
+   ]
+  },
+  {
+   "identifier": "FOR-4",
+   "title": {
+    "es": "Etiquetas de medición en Coral",
+    "en": "Tracking tags on Coral"
+   },
+   "items": [
+    {
+     "id": "FOR-4.1",
+     "text": {
+      "es": "Instalar Tag Manager",
+      "en": "Install Tag Manager"
+     }
+    },
+    {
+     "id": "FOR-4.2",
+     "text": {
+      "es": "Configurar evento de conversión del formulario",
+      "en": "Set up the form conversion event"
+     }
+    }
+   ]
+  },
+  {
+   "identifier": "FOR-5",
+   "title": {
+    "es": "Festivales: editar días individuales",
+    "en": "Festivals: edit individual days"
+   },
+   "items": [
+    {
+     "id": "FOR-5.1",
+     "text": {
+      "es": "Poder quitar un día sin borrar el evento",
+      "en": "Be able to remove one day without deleting the event"
+     }
+    },
+    {
+     "id": "FOR-5.2",
+     "text": {
+      "es": "Personalizar el horario de un solo día",
+      "en": "Customize the schedule of a single day"
+     }
+    },
+    {
+     "id": "FOR-5.3",
+     "text": {
+      "es": "Botón para compartir el evento",
+      "en": "Button to share the event"
+     }
+    }
+   ]
+  },
+  {
+   "identifier": "FOR-6",
+   "title": {
+    "es": "Pendientes del documento del LCF",
+    "en": "Pending items from the LCF document"
+   },
+   "items": [
+    {
+     "id": "FOR-6.1",
+     "text": {
+      "es": "Resolver los puntos marcados en amarillo",
+      "en": "Resolve the points highlighted in yellow"
+     }
+    },
+    {
+     "id": "FOR-6.2",
+     "text": {
+      "es": "Agrupar organizadores y lugares en estadísticas",
+      "en": "Group organizers and venues in statistics"
+     }
+    },
+    {
+     "id": "FOR-6.3",
+     "text": {
+      "es": "Corregir la vista previa al compartir",
+      "en": "Fix the preview when sharing"
+     }
+    }
+   ]
+  },
+  {
+   "identifier": "FOR-7",
+   "title": {
+    "es": "Conector de followthru para Claude",
+    "en": "followthru connector for Claude"
+   },
+   "items": [
+    {
+     "id": "FOR-7.1",
+     "text": {
+      "es": "Servidor de autorización propio",
+      "en": "Own authorization server"
+     }
+    },
+    {
+     "id": "FOR-7.2",
+     "text": {
+      "es": "Alargar la duración de la sesión",
+      "en": "Extend the session duration"
+     }
+    },
+    {
+     "id": "FOR-7.3",
+     "text": {
+      "es": "Página para conectar la cuenta",
+      "en": "Page to connect the account"
+     }
+    }
+   ]
+  },
+  {
+   "identifier": "FOR-8",
+   "title": {
+    "es": "followthru en el teléfono",
+    "en": "followthru on the phone"
+   },
+   "items": [
+    {
+     "id": "FOR-8.1",
+     "text": {
+      "es": "Menú lateral en pantallas chicas",
+      "en": "Side menu on small screens"
+     }
+    },
+    {
+     "id": "FOR-8.2",
+     "text": {
+      "es": "Dashboard en cuadrícula de 2x2",
+      "en": "Dashboard in a 2x2 grid"
+     }
+    }
+   ]
+  },
+  {
+   "identifier": "FOR-9",
+   "title": {
+    "es": "Página de apoyo del portafolio",
+    "en": "Portfolio support page"
+   },
+   "items": [
+    {
+     "id": "FOR-9.1",
+     "text": {
+      "es": "Cobrar en pesos mexicanos",
+      "en": "Charge in Mexican pesos"
+     }
+    },
+    {
+     "id": "FOR-9.2",
+     "text": {
+      "es": "Cuenta regresiva visible",
+      "en": "Visible countdown"
+     }
+    },
+    {
+     "id": "FOR-9.3",
+     "text": {
+      "es": "Cambiar el video por el reel",
+      "en": "Replace the video with the reel"
+     }
+    },
+    {
+     "id": "FOR-9.4",
+     "text": {
+      "es": "Video vertical sin recortes",
+      "en": "Vertical video without cropping"
+     }
+    }
+   ]
+  },
+  {
+   "identifier": "FOR-10",
+   "title": {
+    "es": "Chamby: hablarle sin internet",
+    "en": "Chamby: talk to it offline"
+   },
+   "items": [
+    {
+     "id": "FOR-10.1",
+     "text": {
+      "es": "Transcribir la voz dentro de la Mac",
+      "en": "Transcribe speech on the Mac"
+     }
+    },
+    {
+     "id": "FOR-10.2",
+     "text": {
+      "es": "Pedir permiso de micrófono",
+      "en": "Ask for microphone permission"
+     }
+    }
+   ]
+  },
+  {
+   "identifier": "FOR-11",
+   "title": {
+    "es": "Chamby: preparar publicación",
+    "en": "Chamby: get ready to publish"
+   },
+   "items": [
+    {
+     "id": "FOR-11.1",
+     "text": {
+      "es": "Script de release sin llaves",
+      "en": "Release script without keys"
+     }
+    },
+    {
+     "id": "FOR-11.2",
+     "text": {
+      "es": "Documentar instalación en el README",
+      "en": "Document installation in the README"
+     }
+    }
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "kind": "commit",
+   "repo": "coral",
+   "message": {
+    "es": "fix(lotes-oaxaca): correcciones del QA del cliente (dic-2026)",
+    "en": "fix(lotes-oaxaca): client QA fixes (Dec 2026)"
+   },
+   "files": [
+    "app/(public)/lotes-oaxaca/page.js",
+    "components/Proceso.js",
+    "components/admin/landing/ContactoForm.js"
+   ],
+   "expected": [
+    "FOR-1.1"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "coral",
+   "message": {
+    "es": "feat(landing): landing de pauta /lotes-oaxaca con copy v2 del cliente",
+    "en": "feat(landing): /lotes-oaxaca ad landing with the client's v2 copy"
+   },
+   "files": [
+    "app/(public)/lotes-oaxaca/page.js",
+    "components/CTA.js",
+    "components/GoogleReviews.js"
+   ],
+   "expected": [
+    "FOR-1.2"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "coral",
+   "message": {
+    "es": "fix(seo): la foto para compartir (og:image) vuelve a todas las páginas",
+    "en": "fix(seo): the share image (og:image) is back on every page"
+   },
+   "files": [
+    "app/(public)/blog/[articleId]/page.js",
+    "app/(public)/lotes-oaxaca/page.js",
+    "libs/seo.js"
+   ],
+   "expected": [
+    "FOR-2.1"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "coral",
+   "message": {
+    "es": "feat(seo): imágenes sin /_next/image, alts, FAQPage, OG por página y robots",
+    "en": "feat(seo): images without /_next/image, alts, FAQPage, per-page OG and robots"
+   },
+   "files": [
+    "app/(public)/blog/[articleId]/page.js",
+    "app/(public)/blog/_assets/components/Avatar.js",
+    "app/(public)/blog/_assets/components/CardArticle.js"
+   ],
+   "expected": [
+    "FOR-2.1",
+    "FOR-2.2",
+    "FOR-2.3",
+    "FOR-2.4"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "coral",
+   "message": {
+    "es": "perf(movil): optimización móvil y cierre (PageSpeed 6-dic)",
+    "en": "perf(mobile): mobile optimization and wrap-up (PageSpeed Dec 6)"
+   },
+   "files": [
+    "README.md",
+    "app/(public)/blog/[articleId]/page.js",
+    "app/(public)/blog/_assets/components/Byline.js"
+   ],
+   "expected": [
+    "FOR-3.1"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "coral",
+   "message": {
+    "es": "fix(home): quitar \"Cargando\" del loader y salvaguarda sin JavaScript",
+    "en": "fix(home): remove \"Loading\" from the loader and add a no-JavaScript fallback"
+   },
+   "files": [
+    "app/globals.css",
+    "components/PageLoader.js"
+   ],
+   "expected": [
+    "FOR-3.2"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "coral",
+   "message": {
+    "es": "feat: instalar Google Tag Manager (GTM-W87QS6SS) en el head de todas las páginas",
+    "en": "feat: install Google Tag Manager (GTM-W87QS6SS) in the head of every page"
+   },
+   "files": [
+    "app/layout.js"
+   ],
+   "expected": [
+    "FOR-4.1"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "coral",
+   "message": {
+    "es": "fix(reseñas): cortar el texto por caracteres completos, no por UTF-16",
+    "en": "fix(reviews): cut the text by whole characters, not by UTF-16"
+   },
+   "files": [
+    "components/GoogleReviews.js"
+   ],
+   "expected": []
+  },
+  {
+   "kind": "commit",
+   "repo": "coral",
+   "message": {
+    "es": "feat(siguenos): 4 fotos fijas en lugar del widget de Instagram",
+    "en": "feat(follow-us): 4 fixed photos instead of the Instagram widget"
+   },
+   "files": [
+    "components/Siguenos.js",
+    "components/admin/landing/SocialEmbedsForm.js",
+    "public/siguenos/ameyal.webp"
+   ],
+   "expected": []
+  },
+  {
+   "kind": "commit",
+   "repo": "fronterario",
+   "message": {
+    "es": "feat: quitar un solo dia, buscador de sedes y descripcion en \"Por fecha\"",
+    "en": "feat: remove a single day, venue search and description in \"By date\""
+   },
+   "files": [
+    "app/(private)/(user)/dashboard/festivales/[id]/FestivalPanelClient.js",
+    "app/api/user/festivales/[id]/events/[eventId]/route.js",
+    "components/forms/fields/SearchableSelect.js"
+   ],
+   "expected": [
+    "FOR-5.1"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "fronterario",
+   "message": {
+    "es": "feat: personalizar un solo día de un evento de festival y botón Compartir",
+    "en": "feat: customize a single day of a festival event and Share button"
+   },
+   "files": [
+    "app/fronterario/eventos/[id]/page.js",
+    "components/fronterario/CostFields.js",
+    "components/fronterario/ShareButton.js"
+   ],
+   "expected": [
+    "FOR-5.2",
+    "FOR-5.3"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "fronterario",
+   "message": {
+    "es": "fix: puntos en amarillo del doc del LCF del 27-nov",
+    "en": "fix: points in yellow from the LCF doc of Nov 27"
+   },
+   "files": [
+    "app/api/admin/dashboard/route.js",
+    "app/api/fronterario/catalogo/route.js",
+    "components/forms/fields/AddressAutocomplete.js"
+   ],
+   "expected": [
+    "FOR-6.1"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "fronterario",
+   "message": {
+    "es": "feat: organizadores y lugares agrupados en estadisticas y filtros (PDF 10-nov, nivel 3)",
+    "en": "feat: organizers and venues grouped in statistics and filters (Nov 10 PDF, level 3)"
+   },
+   "files": [
+    "app/(private)/admin/dashboard/page.js",
+    "app/api/admin/dashboard/route.js",
+    "components/fronterario/EventFilters.js"
+   ],
+   "expected": [
+    "FOR-6.2"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "fronterario",
+   "message": {
+    "es": "fix: programa de festivales y vista previa al compartir (PDF 10-nov, nivel 2)",
+    "en": "fix: festival program and preview when sharing (Nov 10 PDF, level 2)"
+   },
+   "files": [
+    "app/fronterario/eventos/[id]/page.js",
+    "app/fronterario/festivales/[slug]/page.js",
+    "components/fronterario/festivales/ProgramByHour.js"
+   ],
+   "expected": [
+    "FOR-6.3"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "fronterario",
+   "message": {
+    "es": "fix(header): pintar el boton de cuenta solo tras hidratar",
+    "en": "fix(header): render the account button only after hydration"
+   },
+   "files": [
+    "components/fronterario/HeaderFronterario.js"
+   ],
+   "expected": []
+  },
+  {
+   "kind": "commit",
+   "repo": "fronterario",
+   "message": {
+    "es": "feat: ciudad(es) en eventos normales, festivales y filtro de agenda",
+    "en": "feat: city/cities on regular events, festivals and the agenda filter"
+   },
+   "files": [
+    "app/api/admin/fronterario/events/[id]/route.js",
+    "app/api/fronterario/events/route.js",
+    "components/admin/events/AdminEventEditForm.js"
+   ],
+   "expected": []
+  },
+  {
+   "kind": "commit",
+   "repo": "fronterario",
+   "message": {
+    "es": "fix(compartir): links y metadatos OG apuntan a www.fronterario.com",
+    "en": "fix(share): links and OG metadata point to www.fronterario.com"
+   },
+   "files": [
+    "config.js",
+    "next-sitemap.config.js"
+   ],
+   "expected": []
+  },
+  {
+   "kind": "commit",
+   "repo": "followthru",
+   "message": {
+    "es": "MCP para Claude: servidor OAuth propio, endpoint /api/mcp y página Conectar Claude",
+    "en": "MCP for Claude: own OAuth server, /api/mcp endpoint and Connect Claude page"
+   },
+   "files": [
+    ".env.example",
+    "CLAUDE.md",
+    "actions/activities.js"
+   ],
+   "expected": [
+    "FOR-7.1",
+    "FOR-7.3"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "followthru",
+   "message": {
+    "es": "MCP: sesión de 30 días y renovación de 90",
+    "en": "MCP: 30-day session and 90-day renewal"
+   },
+   "files": [
+    "libs/oauth/constants.js"
+   ],
+   "expected": [
+    "FOR-7.2"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "followthru",
+   "message": {
+    "es": "Responsive en celular: menú lateral en panel, dashboard 2x2 y paddings",
+    "en": "Responsive on mobile: side menu in the panel, 2x2 dashboard and paddings"
+   },
+   "files": [
+    "app/(app)/conexiones/page.js",
+    "app/(app)/hoy/page.js",
+    "app/(app)/invitaciones/page.js"
+   ],
+   "expected": [
+    "FOR-8.1",
+    "FOR-8.2"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "followthru",
+   "message": {
+    "es": "Contactos: origen, decisor, encaje A/B/C y varios teléfonos y correos",
+    "en": "Contacts: source, decision maker, A/B/C fit and multiple phones and emails"
+   },
+   "files": [
+    "app/(app)/p/[projectId]/contactos/[personId]/page.js",
+    "app/(app)/p/[projectId]/empresas/[companyId]/page.js"
+   ],
+   "expected": []
+  },
+  {
+   "kind": "commit",
+   "repo": "followthru",
+   "message": {
+    "es": "Landing en / para visitantes sin sesión",
+    "en": "Landing at / for visitors without a session"
+   },
+   "files": [
+    "app/page.js"
+   ],
+   "expected": []
+  },
+  {
+   "kind": "commit",
+   "repo": "forafolio",
+   "message": {
+    "es": "/apoyo en pesos: cobro, UI y meta de 60,000 MXN",
+    "en": "/apoyo in pesos: checkout, UI and 60,000 MXN goal"
+   },
+   "files": [
+    "app/api/apoyo/checkout/route.js",
+    "components/apoyo/Campaign.jsx",
+    "libs/apoyo.js"
+   ],
+   "expected": [
+    "FOR-9.1"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "forafolio",
+   "message": {
+    "es": "Cuenta regresiva grande en la página de apoyo",
+    "en": "Big countdown on the support page"
+   },
+   "files": [
+    "components/apoyo/Campaign.jsx"
+   ],
+   "expected": [
+    "FOR-9.2"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "forafolio",
+   "message": {
+    "es": "apoyo: video nuevo (reel de Instagram) en lugar del de TrepCamp",
+    "en": "apoyo: new video (Instagram reel) instead of the TrepCamp one"
+   },
+   "files": [
+    "libs/apoyo.js"
+   ],
+   "expected": [
+    "FOR-9.3"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "forafolio",
+   "message": {
+    "es": "Video sin recorte en pantalla completa y sin matrícula en el destino del apoyo",
+    "en": "Video without cropping in fullscreen and no tuition in where the support goes"
+   },
+   "files": [
+    "components/apoyo/Campaign.jsx",
+    "libs/apoyo.js"
+   ],
+   "expected": [
+    "FOR-9.4"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "forafolio",
+   "message": {
+    "es": "Dominio del sitio: foradelgado.tech a foradelgado.com",
+    "en": "Site domain: foradelgado.tech to foradelgado.com"
+   },
+   "files": [
+    "CLAUDE.md",
+    "config.js"
+   ],
+   "expected": []
+  },
+  {
+   "kind": "commit",
+   "repo": "chamby",
+   "message": {
+    "es": "feat: voz local en la Mac y revisión de evidencia sin modelo",
+    "en": "feat: local voice on the Mac and evidence review without a model"
+   },
+   "files": [
+    "Chamby/Resources/Info.plist",
+    "Chamby/Sources/AppDelegate.swift",
+    "Chamby/Sources/VoiceListener.swift"
+   ],
+   "expected": [
+    "FOR-10.1"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "chamby",
+   "message": {
+    "es": "chore: script de release sin secretos",
+    "en": "chore: release script without secrets"
+   },
+   "files": [
+    "script/release.sh"
+   ],
+   "expected": [
+    "FOR-11.1"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "chamby",
+   "message": {
+    "es": "docs: agregar instalación y atajos al README",
+    "en": "docs: add installation and shortcuts to the README"
+   },
+   "files": [
+    "README.md"
+   ],
+   "expected": [
+    "FOR-11.2"
+   ]
+  },
+  {
+   "kind": "commit",
+   "repo": "chamby",
+   "message": {
+    "es": "feat: alerta de tareas que se van a atrasar (Fase 8)",
+    "en": "feat: alert for tasks that are going to be late (Phase 8)"
+   },
+   "files": [
+    "Chamby/Sources/AppDelegate.swift",
+    "Chamby/Sources/IslandView.swift",
+    "Chamby/Sources/ScheduleRisk.swift"
+   ],
+   "expected": []
+  },
+  {
+   "kind": "file_saved",
+   "fileName": {
+    "es": "cotizacion-coral-diciembre.pdf",
+    "en": "coral-quote-december.pdf"
+   },
+   "folder": "Desktop",
+   "expected": []
+  }
+ ]
+}
