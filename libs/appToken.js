@@ -2,8 +2,8 @@ import { SignJWT, jwtVerify } from "jose";
 
 // Firma y verifica el pase que recibe la app de Mac por el enlace chamby://
 // y que después presenta (Bearer) en /api/app/*. Solo IDENTIFICA al usuario
-// (sub = id de Mongo); el acceso se lee en vivo de la base en cada llamada,
-// así que aprobar o quitar a alguien no requiere que vuelva a iniciar sesión.
+// (sub = id de Mongo); cada llamada busca al usuario en la base, así que
+// borrar una cuenta la deja fuera sin esperar a que venza el pase.
 // Se firma con APP_TOKEN_SECRET (HS256), separado de NEXTAUTH_SECRET.
 
 const ISSUER = "chamby-web";
