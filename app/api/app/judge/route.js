@@ -3,7 +3,6 @@ import connectMongo from "@/libs/mongoose";
 import User from "@/models/User";
 import Usage from "@/models/Usage";
 import { readAppToken } from "@/libs/appToken";
-import { hasBetaAccess } from "@/libs/betaAccess";
 import { parseJudgeRequest, askJudge } from "@/libs/judge";
 
 // Consultas al juez por usuario y día. Un uso normal son decenas.
@@ -34,9 +33,6 @@ export async function POST(req) {
     const user = await User.findById(payload.sub);
     if (!user) {
       return NextResponse.json({ error: "User not found" }, { status: 404 });
-    }
-    if (!hasBetaAccess(user)) {
-      return NextResponse.json({ error: "No beta access" }, { status: 403 });
     }
 
     const day = new Date().toISOString().slice(0, 10);
